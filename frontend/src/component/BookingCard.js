@@ -1,4 +1,5 @@
  const BookingCard = ({ booking }) => {
+  //ther is new booking status
   return (
     <div className="border p-4 rounded shadow mb-3">
       <h3 className="font-bold text-lg">{booking.hotelName}</h3>
