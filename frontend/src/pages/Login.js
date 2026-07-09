@@ -3,6 +3,7 @@ import { loginUser } from "../services/authService";
 import {useLocation,  useNavigate } from "react-router-dom";
 
 function Login() {
+  //this is the login form
   const [form, setForm] = useState({ email: "", password: "" });
   const navigate = useNavigate();
   const location = useLocation();
