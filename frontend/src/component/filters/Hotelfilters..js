@@ -13,7 +13,7 @@
       overflow-y-auto
     "
   >
-    {/* Heading */}
+    {/* Heading of fillters */}
     <h2 className="font-bold mb-4 text-lg text-center md:text-left">
       Filters
     </h2>
