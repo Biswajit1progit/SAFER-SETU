@@ -5,7 +5,7 @@ import { isLoggedIn } from "../utils/auth";
 
 function HotelCard({ hotel, wishlist=[], setWishlist }) {
   const navigate = useNavigate();
- /*  const [liked, setLiked] = useState(false); */
+ /*  const [liked, setLiked] = useState(false); this function is not taking it*/
        const handleClick = () => {
     const token = sessionStorage.getItem("token");
 
