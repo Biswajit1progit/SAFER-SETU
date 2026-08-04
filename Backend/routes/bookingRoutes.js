@@ -8,7 +8,8 @@ router.post("/", createBooking);
 // ✅ GET booking by ID
 router.get("/:id", async (req, res) => {
   try {
-    const booking = await Booking.findById(req.params.id);
+   /*  const booking = await Booking.findById(req.params.id); */
+     const booking = await Booking.findOne({ _id: req.params.id, userId: req.user.id });
 
     if (!booking) {
       return res.status(404).json({ message: "Booking not found" });
