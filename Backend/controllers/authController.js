@@ -3,7 +3,7 @@ const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const user=require("../models/User")
 
-// REGISTER
+// REGISTER tested
 //const SECRET_KEY="mysupersecret123";
 const register = async (req, res) => {
   /* const { name, email, password } = req.body;
