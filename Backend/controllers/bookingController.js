@@ -1,5 +1,5 @@
 const Booking = require("../models/Booking");
-
+// booking controller
 const createBooking = async (req, res) => {
   try {
     const booking = new Booking(req.body);
