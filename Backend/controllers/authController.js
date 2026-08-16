@@ -2,7 +2,7 @@
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const user=require("../models/User")
-
+//booking contoller patch updated
 // REGISTER
 //const SECRET_KEY="mysupersecret123";
 const register = async (req, res) => {
